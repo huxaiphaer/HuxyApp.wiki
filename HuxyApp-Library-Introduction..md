@@ -1,4 +1,4 @@
-This library enables us to come up with cool, beautiful, amazing and customized toast messages in Android applications.
+This library enables us to come up with cool, beautiful, amazing and **customized toast messages** in Android applications.
 
 This can be only done with only one line of code.
 
